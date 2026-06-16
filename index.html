@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="Trustworthy App Download (Community)" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etran Money Transfer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="font-[Inter]">
+
+    <div class="flex flex-col lg:flex-row min-h-screen">
+      <!--SIDEBAR-->
+      <aside
+        class="w-full lg:w-[380px] xl:w-[480px] bg-[#394508] border-b lg:border-b-0 lg:border-r border-white/10 p-6 sm:p-8 lg:p-10 flex flex-col lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto lg:shrink-0"
+      >
+        <div class="flex justify-between items-start mb-8 lg:mb-10">
+          <div class="flex items-center gap-2 mb-10">
+            <img src="/img/Union.png" class="w-5 h-5" alt="Logo" />
+            <span class="text-white font-bold text-xl tracking-tight"
+              >Etran</span
+            >
+          </div>
+          <button
+            class="bg-[#D2FD9C] hover:bg-[#bde88a] transition-colors py-2.5 px-5 rounded-sm font-semibold text-sm"
+          >
+            Get started
+          </button>
+        </div>
+
+        <!-- Hero heading -->
+        <div class="py-4 lg:py-10 xl:py-12">
+          <h1
+            class="text-white text-4xl sm:text-5xl lg:text-5xl xl:text-6xl font-medium leading-tight mb-5"
+          >
+            Money Transfers Made <span class="text-[#D2FD9C]">Simple</span>
+          </h1>
+          <p class="text-[#CBCBCB] text-lg max-w-md leading-relaxed mb-8">
+            No personal credit checks or founder guarantee.
+          </p>
+        </div>
+
+        <div class="mb-8">
+          <h3 class="text-[#D2FD9C] text-lg font-semibold mb-6">
+            Our offerings
+          </h3>
+          <!--cardssssssss-->
+          <div class="grid grid-cols-3 gap-3">
+            <!-- Card 1 -->
+            <div
+              class="bg-[#619111] p-4 sm:p-6 lg:p-5 xl:p-8 rounded-xl flex flex-col items-center text-center hover:bg-[#D2FD9C] transition-all cursor-pointer"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-14"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z"
+                />
+              </svg>
+              <p class="font-medium leading-tight text-xs sm:text-sm">
+                Instant<br />Productivity
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="bg-[#619111] p-4 sm:p-6 lg:p-5 xl:p-8 rounded-xl flex flex-col items-center text-center hover:bg-[#D2FD9C] transition-all cursor-pointer"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-14"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9s2.015-9 4.5-9m0 0a9.015 9.015 0 0 1 8.716 6.747M12 3a9.015 9.015 0 0 0-8.716 6.747m17.432 0c.1.491.168.999.168 1.523s-.068 1.032-.168 1.523m-17.432 0A8.988 8.988 0 0 1 3 12c0-.524.068-1.032.168-1.523m14.264 0a8.988 8.988 0 0 0-14.264 0"
+                />
+              </svg>
+              <p class="font-medium leading-tight text-xs sm:text-sm">
+                Expense<br />Management
+              </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+              class="bg-[#619111] p-4 sm:p-6 lg:p-5 xl:p-8 rounded-xl flex flex-col items-center text-center hover:bg-[#D2FD9C] transition-all cursor-pointer"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-14"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"
+                />
+              </svg>
+              <p class="font-medium leading-tight text-xs sm:text-sm">
+                Advanced<br />Technology
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <nav
+          class="flex flex-wrap gap-4 sm:gap-6 text-base text-[#D2FD9C] mt-auto pt-8"
+        >
+          <a href="#" class="hover:text-white transition-colors">Contact</a>
+          <a href="#" class="hover:text-white transition-colors">Social</a>
+          <a href="#" class="hover:text-white transition-colors">Address</a>
+          <a href="#" class="hover:text-white transition-colors">Legal Terms</a>
+        </nav>
+      </aside>
+
+      <!--------------------------------------------------MAIN CONTENt------------------->
+      <main class="flex-1 p-4 sm:p-6 lg:p-6 xl:p-8">
+        <section class="mb-4">
+          <div class="relative w-full">
+            <img
+              src="/img/Image.png"
+              alt="Efficiency"
+              class="w-full h-[280px] sm:h-[360px] md:h-[440px] lg:h-[420px] xl:h-[700px] rounded-[1.5rem] sm:rounded-[2rem] object-cover"
+            />
+
+            <div
+              class="absolute top-4 right-4 lg:top-8 lg:right-8 bg-[#619111]/70 py-2 px-4 lg:py-4 lg:px-7 rounded-full flex items-center gap-2 lg:gap-3 "
+            >
+              <span class="bg-[#D2FD9C]/70 rounded-full p-1">
+                <svg
+                  class="size-5 lg:size-7"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="3"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+              </span>
+
+              <span class="text-white font-bold text-xs lg:text-base">
+                Money sent
+              </span>
+            </div>
+
+            <div
+              class="absolute bottom-6 left-6 lg:bottom-12 lg:left-28 bg-[#619111]/70 py-2 px-3 lg:py-4 lg:px-7 rounded-full flex items-center gap-2 lg:gap-3 "
+            >
+              <span class="bg-[#D2FD9C]/70 rounded-full p-1">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z"
+                  />
+                </svg>
+              </span>
+
+              <span class="text-white font-bold text-xs lg:text-base">
+                Payment received
+              </span>
+            </div>
+
+            <div
+              class="absolute top-6 left-4 lg:top-20 lg:left-6 bg-[#619111]/70 py-2 px-3 lg:py-4 lg:px-7 rounded-full flex items-center gap-2 lg:gap-3 "
+            >
+              <span class="bg-[#D2FD9C]/70 rounded-full p-1">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M7.5 14.25v2.25m3-4.5v4.5m3-6.75v6.75m3-9v9M6 20.25h12A2.25 2.25 0 0 0 20.25 18V6A2.25 2.25 0 0 0 18 3.75H6A2.25 2.25 0 0 0 3.75 6v12A2.25 2.25 0 0 0 6 20.25Z"
+                  />
+                </svg>
+              </span>
+
+              <span class="text-white font-bold text-xs lg:text-base">
+                Instant received
+              </span>
+            </div>
+          </div>
+
+           <h2
+            class=" text-center text-4xl md:text-4xl font-medium leading-[1.5] my-8 lg:text-5xl lg:mt-10"
+          >
+            We escalate transfer efficiency <br />
+            and productivity
+          </h2>
+
+          <div class="flex justify-center w-full px-4">
+            <div
+              class="flex flex-wrap justify-center items-center gap-x-12 gap-y-10 md:gap-16 lg:mb-16 lg:my-10"
+            >
+              <img
+                src="/img/Logo 01.png"
+                class="h-7 md:h-8 lg:h-10  sm:w-auto object-contain"
+              />
+              <img
+                src="/img/Logo 02.png"
+                class="h-7 md:h-8  lg:h-10  sm:w-auto object-contain"
+              />
+              <img
+                src="/img/Logo 03.png"
+                class="h-7 md:h-8  lg:h-10  sm:w-auto object-contain"
+              />
+              <img
+                src="/img/Logo 04.png"
+                class="h-7 md:h-8  lg:h-10 sm:w-auto object-contain"
+              />
+              <img
+                src="/img/Logo 05.png"
+                class="h-7 md:h-8 lg:h-10  sm:w-auto object-contain"
+              />
+        </section>
+
+        <section class="py-16 sm:py-20 md:py-24 text-center">
+          <h2
+            class="text-3xl sm:text-4xl md:text-5xl font-medium text-[#394508] mb-4 sm:mb-6"
+          >
+            Get More Done In A Week
+          </h2>
+          <p
+            class="text-[#5D5D5D] text-base sm:text-lg md:text-xl mb-8 sm:mb-12 max-w-2xl mx-auto px-4"
+          >
+            Maximize your productivity with smarter tools designed to streamline
+            your workflow, automate tasks, and stay organized.
+          </p>
+          <div class="grid grid-cols-2 lg:grid-cols-2 gap-3 sm:gap-4 md:gap-6">
+            <!-- 2x -->
+            <div
+              class="bg-[#D9F99D] p-4 sm:p-6 rounded-2xl flex flex-col items-center justify-center min-h-[180px] sm:min-h-[240px] md:min-h-[300px]"
+            >
+              <span
+                class="text-6xl sm:text-8xl md:text-[8rem] lg:text-[7rem] xl:text-[9rem] font-bold text-[#394508] leading-none"
+                >2x</span
+              >
+              <p class="text-sm sm:text-base md:text-xl text-[#394508] mt-2">
+                Double Your Productivity
+              </p>
+            </div>
+
+            
+            <div
+              class="bg-[#D9F99D] p-4 sm:p-6 rounded-2xl flex flex-col items-center justify-end min-h-[180px] sm:min-h-[240px] md:min-h-[300px]"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-32 lg:h-32 xl:w-40 xl:h-40 mb-3"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M7.5 14.25v2.25m3-4.5v4.5m3-6.75v6.75m3-9v9M6 20.25h12A2.25 2.25 0 0 0 20.25 18V6A2.25 2.25 0 0 0 18 3.75H6A2.25 2.25 0 0 0 3.75 6v12A2.25 2.25 0 0 0 6 20.25Z"
+                />
+              </svg>
+              <p class="text-sm sm:text-base md:text-xl text-[#394508]">
+                Efficiency Increase Per Transfer
+              </p>
+            </div>
+
+    
+            <div
+              class="bg-[#D9F99D] p-4 sm:p-8 rounded-2xl flex flex-col items-center justify-center min-h-[180px] sm:min-h-[240px] md:min-h-[300px]"
+            >
+              <img
+                src="/img/Vector.png"
+                class="w-28 h-28 sm:w-36 sm:h-36 md:w-44 md:h-44 lg:w-32 lg:h-32 xl:w-44 xl:h-44 mb-4"
+                alt="icon"
+                
+              />
+              <p class="text-sm sm:text-base md:text-xl text-[#394509]">
+                Centralize Your Finances
+              </p>
+            </div>
+
+  
+            <div
+              class="bg-[#D9F99D] p-4 sm:p-6 rounded-2xl flex flex-col items-center justify-center min-h-[180px] sm:min-h-[240px] md:min-h-[300px]"
+            >
+              <span
+                class="text-4xl sm:text-6xl md:text-7xl lg:text-6xl xl:text-8xl font-bold text-[#394509] leading-none mb-3"
+                >130%</span
+              >
+              <p class="text-sm sm:text-base md:text-xl text-[#394509] lg:mt-10">
+                More Activity
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── ----------------SECTION 3_ Most Reliable App------------>
+        <section class="py-16 sm:py-20 md:py-24">
+          <h2
+            class="text-center text-3xl sm:text-4xl md:text-5xl mb-10 sm:mb-14 md:mb-16 text-[#394508] font-medium"
+          >
+            The Most Reliable App
+          </h2>
+
+          <!-- 1-col on mobile/tablet: 2-col on lg -->
+          <div
+            class="flex flex-col lg:flex-row gap-8 md:gap-10 lg:gap-14 items-start"
+          >
+            <div class="flex flex-col gap-5 w-full lg:w-1/2">
+              <img
+                src="/img/Benefit image.png"
+                alt="Card"
+                class="w-full rounded-2xl"
+        
+              />
+              <div>
+                <h3 class="text-xl sm:text-2xl font-medium">
+                  Scale your Team, Not your Card Expenses
+                </h3>
+                <p class="text-gray-600 text-base sm:text-lg pt-2">
+                  Issue virtual and physical cards at no additional cost to
+                  support teams of any size.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-4 w-full lg:w-1/2">
+              <img
+                src="/img/Benefit image2.png"
+                alt="Form"
+                class="w-full rounded-2xl object-cover"
+                
+              />
+              <div>
+                <h3 class="text-xl sm:text-2xl font-medium">
+                  Effortless Paper Tracking, Mobile Convenience
+                </h3>
+                <p class="text-gray-600 text-base sm:text-lg pt-2">
+                  Get precise control and scale with the ability to scan any
+                  card and extract any type of spend.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── -------------SECTION 4_ Full-width image ---------->
+        <section
+          class="px-1 mt-4 mb-14 sm:mb-32 md:mb-40 lg:mb-52 flex justify-center"
+        >
+          <img
+            src="/img/Image (5).png"
+            alt="person using"
+            class="w-full max-w-5xl h-[480px] sm:h-[600px] md:h-[750px] lg:h-full  object-cover "
+            
+          />
+        </section>
+
+        <!-- ── SECTION 5_ First Class Software ── -->
+        <section class="text-center mb-16 sm:mb-20 md:mb-24">
+          <h2
+            class="text-3xl sm:text-4xl md:text-5xl font-medium mb-4  lg:text-6xl sm:mb-5 text-[#394509]"
+          >
+            First Class Software
+          </h2>
+          <p
+            class="text-gray-600 text-base sm:text-lg mb-10 sm:mb-12 md:mb-14 max-w-2xl mx-auto px-4"
+          >
+            Get real-time insights, seamless transactions, and advanced tools to
+            manage your wealth effortlessly.
+          </p>
+
+          
+          <div
+            class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8 lg:gap-6 xl:gap-10"
+          >
+            
+            <div class="flex flex-col items-center gap-3">
+              <div
+                class="bg-[#365314] rounded-2xl w-full h-36 sm:h-44 md:h-52 flex justify-center items-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="w-14 h-14 sm:w-20 sm:h-20 md:w-28 md:h-28 lg:w-24 lg:h-24 xl:w-32 xl:h-32 text-[#D9F99D]"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z"
+                  />
+                </svg>
+              </div>
+              <span class="text-base sm:text-lg font-medium">Safe Storage</span>
+            </div>
+
+            
+            <div class="flex flex-col items-center gap-3">
+              <div
+                class="bg-[#365314] rounded-2xl w-full h-36 sm:h-44 md:h-52 flex justify-center items-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="w-14 h-14 sm:w-20 sm:h-20 md:w-28 md:h-28 lg:w-24 lg:h-24 xl:w-32 xl:h-32 text-[#D9F99D]"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M7.864 4.243A7.5 7.5 0 0 1 19.5 10.5c0 2.92-.556 5.709-1.568 8.268M5.742 6.364A7.465 7.465 0 0 0 4.5 10.5a7.464 7.464 0 0 1-1.15 3.993m1.989 3.559A11.209 11.209 0 0 0 8.25 10.5a3.75 3.75 0 1 1 7.5 0c0 .527-.021 1.049-.064 1.565M12 10.5a14.94 14.94 0 0 1-3.6 9.75m6.633-4.596a18.666 18.666 0 0 1-2.485 5.33"
+                  />
+                </svg>
+              </div>
+              <span class="text-base sm:text-lg font-medium">Secure</span>
+            </div>
+
+            
+            <div class="flex flex-col items-center gap-3">
+              <div
+                class="bg-[#365314] rounded-2xl w-full h-36 sm:h-44 md:h-52 flex justify-center items-center"
+              >
+                <svg
+                  class="w-14 h-14 sm:w-20 sm:h-20 md:w-28 md:h-28 lg:w-24 lg:h-24 xl:w-32 xl:h-32  text-[#D9F99D]"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                  />
+                </svg>
+              </div>
+              <span class="text-base sm:text-lg font-medium"
+                >Earn Interest</span
+              >
+            </div>
+
+            
+            <div class="flex flex-col items-center gap-3">
+              <div
+                class="bg-[#365314] rounded-2xl w-full h-36 sm:h-44 md:h-52 flex justify-center items-center"
+              >
+                <svg
+                  class=" w-14 h-14 sm:w-20 sm:h-20 md:w-28 md:h-28 lg:w-24 lg:h-24 xl:w-32 xl:h-32 text-[#D9F99D]"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                  />
+                </svg>
+              </div>
+              <span class="text-base sm:text-lg font-medium">Family Plans</span>
+            </div>
+          </div>
+        </section>
+        <!-- ── SECTION 6: CTA banner ── -->
+         <section class="px-2 mb-16">
+          <div class="relative rounded-3xl overflow-hidden">
+            <img src="/img/Image (6).png" alt="Download App"
+            class="w-full h-[260px] sm:h-[340px] md:h-[420px] lg:h-[620px] object-cover rounded-3xl" />
+            <div class="absolute inset-0 flex flex-col justify-end p-6 sm:p-10 md:p-12">
+              <div class="pb-6 md:pb-10 lg:pb-16">
+                <h3 class="text-white text-xl sm:text-2xl md:text-3xl lg:text-4xl mb-4 md:mb-6 leading-tight max-w-2xl">
+                  Download Etran and manage everything from your phone.
+                </h3>
+                <button class="bg-[#D9F99D] px-6 sm:px-8 py-2.5 sm:py-3 rounded-lg font-medium hover:bg-white transition text-sm sm:text-base">
+                  Get Started
+                </button>
+              </div>
+            </div>
+          </div>
+         </section>
+         <!-----------------------------------FOOTER ── -->
+          <footer class=" bg-[#E5E5E5] px-8 py-16">
+            <div class="flex flex-col gap-16 sm:gap-28">
+              <div class="flex flex-wrap justify-between items-start gap-8">
+                <img src="/img/Logo-1.png" alt="logo" class="w-16" />
+                <div>
+                  <h4 class="text-[#6B6B6B] mb-4 text-lg">Contact</h4>
+                  <ul class="space-y-2 text-black">
+                    <li><a href="#">hello@figma.com</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">X</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="flex flex-wrap justify-between items-end gap-6">
+                <h2 class="text-4xl sm:text-5xl font-bold leading-none">Etran</h2>
+                <ul class="space-y-2 text-black">
+                  <li><a href="#">Terms & Conditions</a></li>
+                  <li><a href="#">Privacy</a></li>
+                </ul>
+              </div>
+            </div>
+          </footer>
+      </main>
+    </div>
+  </body>
+</html>
